@@ -1,0 +1,777 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="utf-8"/>
+
+    <meta name="application-name" content="Reputacija.hr"/>
+    <meta name="csrf-token" content="IxuRrYnpPlgl8tQ3k1zl0927DldikbB7DaWHEVxc"/>
+    <meta name="session-id" content="5D1r4BZCrDNKM34EqFPmxo9tRz9CeM0CBDCUO9S2"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Cjenik | Reputacija.hr</title>
+
+    <meta name="description" content="Pogledajte naš cjenik za pristup bonitetu, financijskim podacima i poslovnim informacijama hrvatskih tvrtki.">
+    <meta name="keywords" content="cjenik,cijene,bonitet,poslovne informacije,pretplata"/>
+
+            <meta name="robots" content="noindex, nofollow">
+    
+    <meta name="og:site_name" content="Reputacija Boniteti"/>
+    <meta name="og:title" content="Cjenik | Reputacija.hr"/>
+    <meta name="og:type" content="localbusiness"/>
+    <meta property="og:description" content="Pogledajte naš cjenik za pristup bonitetu, financijskim podacima i poslovnim informacijama hrvatskih tvrtki.">
+
+
+    <link rel="shortcut icon" href="/images/favicon/4.png" type="image/x-icon">
+    <link rel="icon" href="/images/favicon/4.png" type="image/x-icon">
+
+    
+    <!-- Google Analytics -->
+            <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-HZT3BTJ9NP"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+
+            gtag('js', new Date());
+            gtag('config', 'G-HZT3BTJ9NP');
+        </script>
+    
+    <!-- Preconnect hints za brže učitavanje resursa -->
+    <link rel="preconnect" href="https://reputacija.hr" crossorigin>
+    <link rel="dns-prefetch" href="https://reputacija.hr">
+
+    
+    <!-- Preload Livewire JS za brže učitavanje -->
+    <link rel="preload" as="script" href="/livewire/livewire.min.js?id=df3a17f2">
+
+    <style>
+        [x-cloak] {
+            display: none !important;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="https://reputacija.hr/css/filament/forms/forms.css?v=3.3.39.0" as="style" onload="this.onload=null;this.rel='stylesheet'"
+            data-navigate-track
+        />
+                <link rel="preload" href="https://reputacija.hr/css/filament/support/support.css?v=3.3.39.0" as="style" onload="this.onload=null;this.rel='stylesheet'"
+            data-navigate-track
+        />
+                <link rel="preload" href="https://reputacija.hr/css/filament-json-column/filament-json-column.css?v=3.3.39.0" as="style" onload="this.onload=null;this.rel='stylesheet'"
+            data-navigate-track
+        />
+                <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/jsoneditor/10.0.2/jsoneditor.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"
+            data-navigate-track
+        />
+    
+<style>
+    :root {
+         --danger-50:254, 242, 242;  --danger-100:254, 226, 226;  --danger-200:254, 202, 202;  --danger-300:252, 165, 165;  --danger-400:248, 113, 113;  --danger-500:239, 68, 68;  --danger-600:220, 38, 38;  --danger-700:185, 28, 28;  --danger-800:153, 27, 27;  --danger-900:127, 29, 29;  --danger-950:69, 10, 10;  --gray-50:250, 250, 250;  --gray-100:244, 244, 245;  --gray-200:228, 228, 231;  --gray-300:212, 212, 216;  --gray-400:161, 161, 170;  --gray-500:113, 113, 122;  --gray-600:82, 82, 91;  --gray-700:63, 63, 70;  --gray-800:39, 39, 42;  --gray-900:24, 24, 27;  --gray-950:9, 9, 11;  --info-50:239, 246, 255;  --info-100:219, 234, 254;  --info-200:191, 219, 254;  --info-300:147, 197, 253;  --info-400:96, 165, 250;  --info-500:59, 130, 246;  --info-600:37, 99, 235;  --info-700:29, 78, 216;  --info-800:30, 64, 175;  --info-900:30, 58, 138;  --info-950:23, 37, 84;  --primary-50:255, 251, 235;  --primary-100:254, 243, 199;  --primary-200:253, 230, 138;  --primary-300:252, 211, 77;  --primary-400:251, 191, 36;  --primary-500:245, 158, 11;  --primary-600:217, 119, 6;  --primary-700:180, 83, 9;  --primary-800:146, 64, 14;  --primary-900:120, 53, 15;  --primary-950:69, 26, 3;  --success-50:240, 253, 244;  --success-100:220, 252, 231;  --success-200:187, 247, 208;  --success-300:134, 239, 172;  --success-400:74, 222, 128;  --success-500:34, 197, 94;  --success-600:22, 163, 74;  --success-700:21, 128, 61;  --success-800:22, 101, 52;  --success-900:20, 83, 45;  --success-950:5, 46, 22;  --warning-50:255, 251, 235;  --warning-100:254, 243, 199;  --warning-200:253, 230, 138;  --warning-300:252, 211, 77;  --warning-400:251, 191, 36;  --warning-500:245, 158, 11;  --warning-600:217, 119, 6;  --warning-700:180, 83, 9;  --warning-800:146, 64, 14;  --warning-900:120, 53, 15;  --warning-950:69, 26, 3;     }
+</style>
+
+    <link rel="preload" as="style" href="https://reputacija.hr/build/assets/app-DyTNrmRN.css" /><link rel="stylesheet" href="https://reputacija.hr/build/assets/app-DyTNrmRN.css" data-navigate-track="reload" />
+    <!--[if lt IE 9]>
+    <script src="/js/html5shiv.min.js"></script>
+    <![endif]-->
+
+<!-- Livewire Styles --><style >[wire\:loading][wire\:loading], [wire\:loading\.delay][wire\:loading\.delay], [wire\:loading\.inline-block][wire\:loading\.inline-block], [wire\:loading\.inline][wire\:loading\.inline], [wire\:loading\.block][wire\:loading\.block], [wire\:loading\.flex][wire\:loading\.flex], [wire\:loading\.table][wire\:loading\.table], [wire\:loading\.grid][wire\:loading\.grid], [wire\:loading\.inline-flex][wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.none][wire\:loading\.delay\.none], [wire\:loading\.delay\.shortest][wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter][wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short][wire\:loading\.delay\.short], [wire\:loading\.delay\.default][wire\:loading\.delay\.default], [wire\:loading\.delay\.long][wire\:loading\.delay\.long], [wire\:loading\.delay\.longer][wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest][wire\:loading\.delay\.longest] {display: none;}[wire\:offline][wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}:root {--livewire-progress-bar-color: #2299dd;}[x-cloak] {display: none !important;}[wire\:cloak] {display: none !important;}</style>
+</head>
+
+<body class="antialiased min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] font-sans flex flex-col">
+<!--[if lt IE 9]>
+<p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade
+    your browser</a> to improve your experience.</p>
+<![endif]-->
+
+<header id="main-header"
+        class="bg-[var(--primary)] text-white min-h-[60px] md:min-h-20 flex-shrink-0 fixed top-0 w-full z-50 transition-transform duration-300">
+    <div class="w-[95%] max-w-[1400px] lg:min-w-0 mx-auto">
+        <div class="grid grid-cols-12 items-center h-[60px] md:h-auto md:min-h-[65px]">
+            <!-- Logo (Left - Desktop: 3 cols, Mobile: 9 cols) -->
+            <div class="col-span-9 md:col-span-3 flex items-center pl-4 md:pt-5 justify-start">
+                <a href="https://reputacija.hr" class="inline-block hover:border-b-0">
+    <img alt="Reputacija Logo - Naslovnica"
+         class="w-full max-w-[210px] h-full max-h-screen object-contain"
+         src="https://reputacija.hr/images/logo.svg">
+</a>
+            </div>
+
+            <!-- Search (Center - Desktop only: 6 cols) -->
+            <div class="col-span-6 hidden pt-4 md:flex items-center justify-center">
+                <div class="w-[80%] mx-auto flex items-center">
+                    <form wire:snapshot="{&quot;data&quot;:{&quot;id&quot;:&quot;header-search&quot;,&quot;placeholder&quot;:&quot;Pretra\u017ei ime tvrtke ili vlasnika&quot;,&quot;containerClass&quot;:&quot;flex-1&quot;,&quot;inputClass&quot;:&quot;&quot;,&quot;buttonClass&quot;:&quot;&quot;,&quot;mobileStyle&quot;:false},&quot;memo&quot;:{&quot;id&quot;:&quot;mA60suRd6zHZ8EyYbB1f&quot;,&quot;name&quot;:&quot;search-input&quot;,&quot;path&quot;:&quot;cjenik&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;hr&quot;},&quot;checksum&quot;:&quot;92061d1768b9a5dbf6da3cfdb2b9f6ee0722104ded14367b8ca2b822ddfac988&quot;}" wire:effects="[]" wire:id="mA60suRd6zHZ8EyYbB1f" method="GET" action="/pretraga" class="relative flex-1"
+      x-data="{
+        searchTerm: '',
+        init() {
+            // Get search term from URL parameter on page load
+            const urlParams = new URLSearchParams(window.location.search);
+            this.searchTerm = urlParams.get('s') || '';
+            
+            // Listen for browser back/forward navigation
+            window.addEventListener('popstate', () => {
+                const urlParams = new URLSearchParams(window.location.search);
+                this.searchTerm = urlParams.get('s') || '';
+            });
+        },
+        submitForm() {
+            // Preserve existing GET parameters from current URL
+            const currentParams = new URLSearchParams(window.location.search);
+            const form = $el;
+            
+            // Add existing parameters as hidden inputs (except 's' which is handled by the input)
+            for (const [key, value] of currentParams) {
+                if (key !== 's') {
+                    let hiddenInput = form.querySelector(`input[name='${key}']`);
+                    if (!hiddenInput) {
+                        hiddenInput = document.createElement('input');
+                        hiddenInput.type = 'hidden';
+                        hiddenInput.name = key;
+                        form.appendChild(hiddenInput);
+                    }
+                    hiddenInput.value = value;
+                }
+            }
+            
+            // Submit the form
+            form.submit();
+        }
+      }">
+    <input
+        id="header-search"
+        name="s"
+        class="w-full h-[38px] bg-[var(--input-bg)] border-2 border-[var(--border-dark)] rounded text-lg px-4 pr-28 text-[var(--text-primary)] float-left focus:bg-[var(--input-bg-focus)] focus:outline-none "
+        type="text"
+        x-model="searchTerm"
+        placeholder="Pretraži ime tvrtke ili vlasnika"
+        @keydown.enter="submitForm()"
+         style="font-size:1.1rem;"     >
+    <button
+        x-show="searchTerm"
+        x-transition:enter="transition-all duration-200 ease-out"
+        x-transition:enter-start="opacity-0 scale-90"
+        x-transition:enter-end="opacity-100 scale-100"
+        x-transition:leave="transition-all duration-150 ease-in"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-90"
+        type="button"
+        @click="searchTerm = ''"
+        aria-label="Očisti pretragu"
+        class="w-[38px] h-[38px] bg-transparent ml-[-90px] float-left border-0 cursor-pointer flex items-center justify-center hover:bg-[var(--border)] transition-colors text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+        @mouseenter="$el.blur()"
+    >
+        <i class="fas fa-times"></i>
+    </button>
+    <button
+        type="submit"
+        @click="submitForm()"
+        aria-label="Pretraži"
+        class="w-[52px] h-[38px] bg-[var(--accent)] ml-[-52px] float-left border-0 cursor-pointer rounded-r flex items-center justify-center hover:bg-[var(--accent-hover)] transition-colors "
+    >
+        <i class="fas fa-search text-white"></i>
+    </button>
+</form>
+
+                                    </div>
+            </div>
+
+            <!-- Login/Register Links or Navigation (Right - Desktop only: 3 cols) -->
+            <div
+                class="col-span-3 pt-4 hidden md:flex items-center justify-end text-white whitespace-nowrap text-[80%] md:text-[100%]">
+                                    <a href="https://reputacija.hr/prijava"
+                       class="text-white font-semibold mx-2 max-w-[140px] overflow-hidden whitespace-nowrap text-ellipsis hover:text-white hover:border-b-0 ">
+                        Prijava
+                    </a>
+                    <span class="text-white">|</span>
+                    <a href="https://reputacija.hr/registracija"
+                       class="text-white font-semibold mx-2 max-w-[140px] overflow-hidden whitespace-nowrap text-ellipsis hover:text-white hover:border-b-0 ">
+                        Registracija
+                    </a>
+                            </div>
+
+            <!-- Mobile Hamburger Menu (Mobile only: 3 cols) -->
+            <div class="col-span-3 md:hidden">
+                <div
+                    class="relative z-20 h-[60px] w-[60px] md:h-20 md:w-20 ml-auto bg-[var(--primary)] transition-all duration-400">
+                    <button
+                        type="button"
+                        id="mobile-menu-toggle"
+                        class="bg-transparent border-0 outline-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
+                        aria-label="Otvori izbornik"
+                    >
+                        <img src="/images/burger-ico.png" alt="Meni" class="tut_3">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Border separator that moves with header - desktop only -->
+    <div class="w-full h-[3px] bg-[var(--border)] hidden md:block mt-[12px]"></div>
+</header>
+
+<!-- Mobile Search Bar (Always visible below header on mobile) -->
+<div id="mobile-search-bar"
+     class="bg-[var(--primary)] md:hidden fixed top-[60px] w-full z-40 shadow-sm transition-transform duration-300">
+    <div class="w-full max-w-[1400px] lg:min-w-0 mx-auto pb-2 px-3">
+        <form wire:snapshot="{&quot;data&quot;:{&quot;id&quot;:&quot;mobile-search&quot;,&quot;placeholder&quot;:&quot;Pretra\u017ei ime tvrtke ili vlasnika&quot;,&quot;containerClass&quot;:&quot;w-full min-h-[40px] flex justify-center&quot;,&quot;inputClass&quot;:&quot;h-[40px] border border-[var(--border)]&quot;,&quot;buttonClass&quot;:&quot;h-[40px]&quot;,&quot;mobileStyle&quot;:true},&quot;memo&quot;:{&quot;id&quot;:&quot;8OkDoiKduhwC6ygqRh7v&quot;,&quot;name&quot;:&quot;search-input&quot;,&quot;path&quot;:&quot;cjenik&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;hr&quot;},&quot;checksum&quot;:&quot;9bb20c151b94e1471eb99aba013971f898980f07998459ce76a73c3a8a31baf4&quot;}" wire:effects="[]" wire:id="8OkDoiKduhwC6ygqRh7v" method="GET" action="/pretraga" class="relative w-full min-h-[40px] flex justify-center"
+      x-data="{
+        searchTerm: '',
+        init() {
+            // Get search term from URL parameter on page load
+            const urlParams = new URLSearchParams(window.location.search);
+            this.searchTerm = urlParams.get('s') || '';
+            
+            // Listen for browser back/forward navigation
+            window.addEventListener('popstate', () => {
+                const urlParams = new URLSearchParams(window.location.search);
+                this.searchTerm = urlParams.get('s') || '';
+            });
+        },
+        submitForm() {
+            // Preserve existing GET parameters from current URL
+            const currentParams = new URLSearchParams(window.location.search);
+            const form = $el;
+            
+            // Add existing parameters as hidden inputs (except 's' which is handled by the input)
+            for (const [key, value] of currentParams) {
+                if (key !== 's') {
+                    let hiddenInput = form.querySelector(`input[name='${key}']`);
+                    if (!hiddenInput) {
+                        hiddenInput = document.createElement('input');
+                        hiddenInput.type = 'hidden';
+                        hiddenInput.name = key;
+                        form.appendChild(hiddenInput);
+                    }
+                    hiddenInput.value = value;
+                }
+            }
+            
+            // Submit the form
+            form.submit();
+        }
+      }">
+    <input
+        id="mobile-search"
+        name="s"
+        class="w-full h-[38px] bg-[var(--input-bg)] border-2 border-[var(--border-dark)] rounded text-lg px-4 pr-28 text-[var(--text-primary)] float-left focus:bg-[var(--input-bg-focus)] focus:outline-none h-[40px] border border-[var(--border)]"
+        type="text"
+        x-model="searchTerm"
+        placeholder="Pretraži ime tvrtke ili vlasnika"
+        @keydown.enter="submitForm()"
+         style="font-size: 16px;"     >
+    <button
+        x-show="searchTerm"
+        x-transition:enter="transition-all duration-200 ease-out"
+        x-transition:enter-start="opacity-0 scale-90"
+        x-transition:enter-end="opacity-100 scale-100"
+        x-transition:leave="transition-all duration-150 ease-in"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-90"
+        type="button"
+        @click="searchTerm = ''"
+        aria-label="Očisti pretragu"
+        class="w-[38px] h-[38px] bg-transparent absolute right-[52px] top-0 h-full border-0 cursor-pointer flex items-center justify-center hover:bg-[var(--border)] transition-colors text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+        @mouseenter="$el.blur()"
+    >
+        <i class="fas fa-times"></i>
+    </button>
+    <button
+        type="submit"
+        @click="submitForm()"
+        aria-label="Pretraži"
+        class="w-[52px] h-[38px] bg-[var(--accent)] absolute right-0 top-0 h-full border-0 cursor-pointer rounded-r flex items-center justify-center hover:bg-[var(--accent-hover)] transition-colors h-[40px]"
+    >
+        <i class="fas fa-search text-white"></i>
+    </button>
+</form>
+    </div>
+    <!-- Border separator for mobile - at bottom of search container -->
+    
+</div>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden md:hidden">
+    <div id="mobile-menu-sidebar"
+         class="fixed top-0 right-0 h-full w-80 bg-[var(--primary)] shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="flex flex-col h-full">
+            <!-- Header -->
+            <div
+                class="bg-[var(--primary)] text-white p-4 flex justify-between items-center border-b border-white border-opacity-20">
+                <h2 class="text-lg font-semibold">Meni</h2>
+                <button id="mobile-menu-close" class="text-white text-xl font-bold" aria-label="Zatvori izbornik">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="flex-1 p-4 overflow-y-auto">
+                <ul class="m-0 p-0 list-none space-y-2">
+                                            <li>
+                            <a href="https://reputacija.hr/prijava"
+                               class="flex items-center p-2 rounded-md text-sm transition-all duration-200 group text-white text-opacity-90 hover:bg-white hover:bg-opacity-20 hover:text-white">
+                                <i class="fas fa-sign-in-alt mr-3 text-white text-opacity-70 group-hover:text-opacity-100 transition-all"></i>
+                                <span class="flex-1 ">Prijava</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://reputacija.hr/registracija"
+                               class="flex items-center p-2 rounded-md text-sm transition-all duration-200 group text-white text-opacity-90 hover:bg-white hover:bg-opacity-20 hover:text-white">
+                                <i class="fas fa-user-plus mr-3 text-white text-opacity-70 group-hover:text-opacity-100 transition-all"></i>
+                                <span
+                                    class="flex-1 ">Registracija</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://reputacija.hr/kontakt"
+                               class="flex items-center p-2 rounded-md text-sm transition-all duration-200 group text-white text-opacity-90 hover:bg-white hover:bg-opacity-20 hover:text-white">
+                                <i class="fas fa-envelope mr-3 text-white text-opacity-70 group-hover:text-opacity-100 transition-all"></i>
+                                <span class="flex-1 ">Kontakt</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://reputacija.hr/cjenik"
+                               class="flex items-center p-2 rounded-md text-sm transition-all duration-200 group bg-white bg-opacity-20 text-white">
+                                <i class="fas fa-tags mr-3 text-white text-opacity-100 transition-all"></i>
+                                <span
+                                    class="flex-1 font-medium">Cjenik</span>
+                            </a>
+                        </li>
+
+
+
+
+
+
+
+                                    </ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+<!--pricing list-->
+
+  <div class="section-frame">
+    <div class="section-header">
+      <h2 class="section-title">Odaberi paket koji ti treba.</h2>
+      <h2 class="section-title">Isprobaj besplatno 7 dana.</h2>
+      <p class="section-subtitle">I kasnije možeš kupiti veći paket i nadoplatiti razliku.</p>
+    </div>
+
+    <div class="cards-wrapper">
+      <!-- Kartica 1 -->
+      <div class="card">
+        <h3 class="card-title">Osnovni</h3>
+        <div class="card-price">
+          <span class="price-number">390</span>
+          <span class="price-currency">EUR</span>
+        </div>
+        <p class="price-desc">po korisniku / godišnje</p>
+        <button class="card-btn">Odaberi</button>
+        <div class="divider"></div>
+
+        <h3 class="card-section-title">Paket uključuje</h3>
+        <ul class="package-items">
+          <li class="package-item">
+            <img src="save 1.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-main">Praćenje poslovanja uz obavijest na mail</span>
+              <span class="item-sub">do 100 tvrtki</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Popis.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-main">Sve financijske informacije </span>
+              <span class="item-sub">Bilanca, RDG, bonitet, itd.</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="compare 1.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Usporedba poslovanja tvrtki</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="pdf-icon.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Izvoz stranice subjekta u PDF</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Excel.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Izvoz financijskih podataka u Excel</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Blokada.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Blokiranje računa, porezni dugovi, sudske objave, neisplate plaće</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Kartica 2 (naglašena plavim borderom i plavim buttonom) -->
+      <div class="card card-highlighted">
+        <h3 class="card-title">Srednji</h3>
+        <div class="card-price">
+          <span class="price-number">590</span>
+          <span class="price-currency">EUR</span>
+        </div>
+        <p class="price-desc">po korisniku / godišnje</p>
+        <button class="card-btn btn-highlighted">Odaberi</button>
+        <div class="divider"></div>
+
+        <h3 class="card-section-title">Sve iz osnovnog, plus:</h3>
+        <ul class="package-items">
+          <li class="package-item">
+            <img src="save 1.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-main">Praćenje poslovanja uz obavijest na mail</span>
+              <span class="item-sub">do 500 tvrtki</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Tražilica.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-main">Napredna tražilica </span>
+              <span class="item-sub">do 1.000 tvrtki s javno dostupnim kontaktima</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="eye.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Tko je gledao profil mojeg poslovnog subjekta</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Predlozak.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Korištenje gotovih predložaka za prikaz podataka</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="compare 1.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Usporedba vlasnika - tko je uspješniji</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="dollar.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Kreditni rating tvrtki</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Reputacija.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Reputacija tvrtke - dobra, upitna ili loša</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="images.jfif" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Index rizika od neplaćanja</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="struktura.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Vlasnička struktura - vlasnici, direktori i povezane osobe</span>
+            </span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <!-- Kartica 3 -->
+      <div class="card">
+        <h3 class="card-title">Napredni</h3>
+        <div class="card-price">
+          <span class="price-number">990</span>
+          <span class="price-currency">EUR</span>
+        </div>
+        <p class="price-desc">po korisniku / godišnje</p>
+        <button class="card-btn">Odaberi</button>
+        <div class="divider"></div>
+
+        <h3 class="card-section-title">Sve iz srednjeg, plus:</h3>
+        <ul class="package-items">
+          <li class="package-item">
+            <img src="save 1.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-main">Praćenje poslovanja uz obavijest na mail</span>
+              <span class="item-sub">do 1.000 tvrtki</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="Tražilica.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-main">Napredna tražilica</span>
+              <span class="item-sub">do 5.000 tvrtki s javno dostupnim kontaktima</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="images (1).jfif" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Oglas na profilima konkurenata iste primarne djelatnosti</span>
+            </span>
+          </li>
+           <li class="package-item">
+            <img src="Excel.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Izvoz do 10.000 subjekata godišnje u Excel</span>
+            </span>
+          </li>
+           <li class="package-item">
+            <img src="whatsapp.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Whatsapp AI asistent (uskoro)</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="dollar.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Procjena trenutne vrijednosti svake tvrtke u Hrvatskoj</span>
+            </span>
+          </li>
+          <li class="package-item">
+            <img src="interview.png" alt="" class="item-icon" />
+            <span class="item-text">
+              <span class="item-sub">Intevrju s vlasnikom/direktorom objavljen na poslovnom portalu</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="pricing-footer">
+        <p class="pricing-footer-line">*PDV nije uključen u cijenu</p>
+        <p class="pricing-footer-line">Na sve pakete primjenjuju se naši uvjeti korištenja. U slučaju kupovine više pretplata unutar iste organizacije odobravamo dodatne popuste.</p>
+    </div>
+  </div>
+
+
+
+<!--pricing list-->
+
+<footer class="bg-[var(--primary)] text-white py-12 px-4 flex-shrink-0">
+    <div class="w-[95%] max-w-[1400px] lg:min-w-0 mx-auto px-4">
+        <div class="flex flex-col md:flex-row gap-6">
+            <div class="w-full md:w-1/4">
+                <a href="https://reputacija.hr" class="inline-block hover:border-b-0">
+                    <img src="https://reputacija.hr/images/reputacija_logo.svg" alt="Reputacija Logo - Naslovnica" loading="lazy">
+                </a>
+            </div>
+            <div class="w-full md:w-1/3">
+                <ul class="space-y-2 leading-8">
+                    <li><a href="https://reputacija.hr/kontakt" class="text-white hover:text-white">Kontakt</a></li>
+                    <li><a href="https://reputacija.hr/cjenik" class="text-white hover:text-white">Cjenik</a></li>
+
+                    </li>
+                </ul>
+            </div>
+                    </div>
+    </div>
+</footer>
+
+<div wire:snapshot="{&quot;data&quot;:{&quot;isFilamentNotificationsComponent&quot;:true,&quot;notifications&quot;:[[],{&quot;class&quot;:&quot;Filament\\Notifications\\Collection&quot;,&quot;s&quot;:&quot;wrbl&quot;}]},&quot;memo&quot;:{&quot;id&quot;:&quot;ANTisGRC8mthosA4zM7x&quot;,&quot;name&quot;:&quot;notifications&quot;,&quot;path&quot;:&quot;cjenik&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;hr&quot;},&quot;checksum&quot;:&quot;bdd0e3ebf7ca91d0efdf0ec7780ad5789c3ecc1aa4cbbd4e8772fd7e69e0ae11&quot;}" wire:effects="{&quot;listeners&quot;:[&quot;notificationsSent&quot;,&quot;notificationSent&quot;,&quot;notificationClosed&quot;]}" wire:id="ANTisGRC8mthosA4zM7x">
+    <div
+        class="fi-no pointer-events-none fixed inset-4 z-50 mx-auto flex gap-3 items-end flex-col-reverse justify-end"
+        role="status"
+    >
+            </div>
+
+    </div>
+
+<script>
+        window.filamentData = []    </script>
+
+            
+            <script defer src="https://reputacija.hr/js/filament/notifications/notifications.js?v=3.3.39.0"
+                
+                
+                
+                
+                
+                
+            ></script>
+        
+                
+            <script defer src="https://reputacija.hr/js/filament/support/support.js?v=3.3.39.0"
+                
+                
+                
+                
+                
+                
+            ></script>
+        
+                
+            <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jsoneditor/10.0.2/jsoneditor.min.js"
+                
+                
+                
+                
+                
+                
+            ></script>
+        
+                
+            <script defer src="https://reputacija.hr/js/filament-json-column/filament-json-column-js.js?v=3.3.39.0"
+                
+                
+                
+                
+                
+                
+            ></script>
+        
+    
+<style>
+    :root {
+            }
+</style>
+
+
+
+<link rel="modulepreload" as="script" href="https://reputacija.hr/build/assets/app-DM3esnyZ.js" /><script type="module" src="https://reputacija.hr/build/assets/app-DM3esnyZ.js" data-navigate-track="reload"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu elements
+            const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+            const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+            const mobileMenuSidebar = document.getElementById('mobile-menu-sidebar');
+            const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+            // Open mobile menu
+            function openMobileMenu() {
+                mobileMenuOverlay.classList.remove('hidden');
+                // Small delay to ensure overlay is visible before animation
+                setTimeout(() => {
+                    mobileMenuSidebar.style.transform = 'translateX(0)';
+                }, 10);
+                // Prevent body scroll when menu is open
+                document.body.style.overflow = 'hidden';
+            }
+
+            // Close mobile menu
+            function closeMobileMenu() {
+                mobileMenuSidebar.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    mobileMenuOverlay.classList.add('hidden');
+                }, 300);
+                // Restore body scroll
+                document.body.style.overflow = '';
+            }
+
+            // Event listeners
+            mobileMenuToggle.addEventListener('click', function () {
+                if (mobileMenuOverlay.classList.contains('hidden')) {
+                    openMobileMenu();
+                } else {
+                    closeMobileMenu();
+                }
+            });
+            mobileMenuClose.addEventListener('click', closeMobileMenu);
+
+            // Close menu when clicking on overlay (outside sidebar)
+            mobileMenuOverlay.addEventListener('click', function (e) {
+                if (e.target === mobileMenuOverlay) {
+                    closeMobileMenu();
+                }
+            });
+
+            // Close menu when pressing Escape key
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !mobileMenuOverlay.classList.contains('hidden')) {
+                    closeMobileMenu();
+                }
+            });
+
+            // Focus management and search functionality
+            function focusSearchInput() {
+                // Only focus on desktop devices (not mobile/tablet)
+                const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
+                    ('ontouchstart' in window) ||
+                    (window.innerWidth < 768);
+
+                if (isMobile) {
+                    return; // Don't focus on mobile devices
+                }
+
+                const headerSearch = document.getElementById('header-search');
+
+                if (window.innerWidth >= 768 && headerSearch && headerSearch.offsetParent !== null) {
+                    headerSearch.focus();
+                }
+            }
+
+            // Focus on page load
+            focusSearchInput();
+
+            // Re-focus on window resize
+            window.addEventListener('resize', function () {
+                setTimeout(focusSearchInput, 100);
+            });
+
+            // Auto-hide header on scroll
+            let lastScrollY = 0;
+            let scrollUpDistance = 0;
+            const header = document.getElementById('main-header');
+            const mobileSearchBar = document.getElementById('mobile-search-bar');
+            const scrollThreshold = 50;
+
+            function handleScroll() {
+                const currentScrollY = window.scrollY;
+
+                if (currentScrollY > 50) {
+                    if (currentScrollY > lastScrollY) {
+                        // Scrolling down - hide header and reset scroll up distance
+                        scrollUpDistance = 0;
+                        header.style.transform = 'translateY(-100%)';
+                        if (mobileSearchBar) {
+                            mobileSearchBar.style.transform = 'translateY(-260%)';
+                        }
+                    } else if (currentScrollY < lastScrollY) {
+                        // Scrolling up - accumulate distance
+                        scrollUpDistance += lastScrollY - currentScrollY;
+
+                        if (scrollUpDistance > scrollThreshold) {
+                            // Show header after scrolling up enough distance
+                            header.style.transform = 'translateY(0)';
+                            if (mobileSearchBar) {
+                                mobileSearchBar.style.transform = 'translateY(0)';
+                            }
+                        }
+                    }
+                } else {
+                    // Near top of page - always show header and reset distance
+                    scrollUpDistance = 0;
+                    header.style.transform = 'translateY(0)';
+                    if (mobileSearchBar) {
+                        mobileSearchBar.style.transform = 'translateY(0)';
+                    }
+                }
+
+                lastScrollY = currentScrollY;
+            }
+
+            // Throttle scroll events for better performance
+            let scrollTimeout;
+            window.addEventListener('scroll', function () {
+                if (scrollTimeout) {
+                    clearTimeout(scrollTimeout);
+                }
+                scrollTimeout = setTimeout(handleScroll, 10);
+            });
+        });
+    </script>
+
+<script src="/livewire/livewire.min.js?id=df3a17f2"   data-csrf="IxuRrYnpPlgl8tQ3k1zl0927DldikbB7DaWHEVxc" data-update-uri="/livewire/update" data-navigate-once="true"></script>
+</body>
+</html>

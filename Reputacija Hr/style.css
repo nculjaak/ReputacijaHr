@@ -1,0 +1,230 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fff;
+}
+
+/* Frame sekcije */
+.section-frame {
+  background-color: #fff;
+  padding: 40px 100px;
+  margin: 40px 40px;
+  overflow-y: auto; 
+}
+
+/* Header sekcije */
+.section-header {
+    padding-top: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 40px;
+  color: #000;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.section-subtitle {
+  font-weight: 300;
+  font-size: 20px;
+  color: #606165;
+  margin-top: 16px;
+}
+
+
+.cards-wrapper {
+  display: flex;
+  justify-content: center; 
+  gap: 0;
+  padding-bottom: 20px;
+  background-color: #fff;
+}
+
+/* Kartica */
+.card {
+  flex: 0 0 auto;
+  width: 304px;
+  background-color: #fff;
+  border: 1px solid #D9D9D9;
+  border-radius: 8px;
+  padding-bottom: 24px;
+  margin-right: 0;
+  padding-right: 16px;
+}
+
+/* Highlighted kartica */
+.card-highlighted {
+  border: 2px solid #0056F3;
+  border-radius: 8;
+  padding-right: 16px;
+}
+
+/* Kartica naslov */
+.card-title {
+  text-align: center;
+  font-weight: 600;
+  font-size: 32px;
+  color: #1F1F1F;
+  margin-top: 40px;
+}
+
+/* Cijena */
+.card-price {
+  text-align: center;
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+}
+
+.price-number {
+  font-size: 32px;
+  font-weight: 600;
+  color: #1F1F1F;
+}
+
+.price-currency {
+  font-size: 16px;
+  font-weight: 400;
+  color: #606165;
+  margin-left: 4px;
+}
+
+.price-desc {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  color: #606165;
+  margin-top: 8px;
+}
+
+/* Button */
+.card-btn {
+  display: block;
+  margin: 12px auto 0 auto;
+  padding: 14px 32px;
+  background-color: #fff;
+  color: #0056F3;
+  border: 1px solid #C4C7C5;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.card-btn:hover {
+  background-color: #0056F3; 
+  color: #fff; 
+}
+
+.btn-highlighted {
+  background-color: #0056F3;
+  color: #fff;
+  border: 0px;
+}
+
+.divider {
+  height: 1px;
+  background-color: #D9D9D9;
+  margin: 24px 16px 0 16px;
+}
+
+/* Ponuda */
+.card-section-title {
+  margin-top: 24px;
+  margin-left: 16px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1F1F1F;
+}
+
+/* Lista stavki paketa */
+.package-items {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0 16px;
+}
+
+/* Stavka */
+.package-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+/* Ikonica */
+.item-icon {
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+/* Tekst */
+.item-text {
+  display: flex;
+  flex-direction: column;
+  margin-left: 4px;
+}
+
+.item-main {
+  font-weight: 600;
+  font-size: 16px;
+  color: #606165;
+}
+
+.item-sub {
+  font-weight: 400;
+  font-size: 14px;
+  color: #606165;
+}
+
+.pricing-footer {
+  max-width: 1240px; 
+  margin: 0 auto;    
+  padding: 20px 16px 0 16px;
+}
+
+.pricing-footer-line {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  color: #606165;
+  line-height: 1.5;
+  text-align: left;
+  margin: 0 0 8px 0; 
+}
+
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+  .section-frame {
+    padding: 20px;
+  }
+
+  .cards-wrapper {
+    overflow-x: auto;          
+    justify-content: flex-start; 
+    gap: 16px;                 
+  }
+
+  .card {
+    width: 250px; 
+    flex: 0 0 auto; 
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-subtitle {
+    font-size: 16px;
+  }
+
+  .card-title {
+    font-size: 24px;
+  }
+}
